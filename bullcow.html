@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #469c9c;
+    --ko: #10b3b3;
+    --en: #145454;
+    --brand-bg: #145454;
+    --brand-text: #9be0e0;
+  }
+  body { margin: 0; }
+  .banner {
+    container-type: inline-size;
+    width: 100%;
+    max-width: 1200px;
+    aspect-ratio: 1200 / 630;
+    margin: 0 auto;
+    background: var(--bg);
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 3cqw 0;
+    box-sizing: border-box;
+    font-family: 'Jua', sans-serif;
+    overflow: hidden;
+  background: url("https://soosooland.com/yagoo/yagoo51.png") center / cover;
+}
+  .title { text-align: center; line-height: 1.05; }
+  .ko { font-size: 11cqw; color: var(--ko);}
+  .en { font-size: 5cqw; letter-spacing: 0.5cqw; color: var(--en); }
+  .art {
+  position: absolute;
+  left: 10cqw;
+  right: 10cqw;
+  bottom: 9cqw;     /* 아래에서 얼마나 띄울지 */
+  height: 22cqw;    /* 여기를 바꾸세요 */
+  width: 80cqw;     /* 그림 최대 가로 */
+  object-fit: contain;
+}
+ .brand {
+    position: absolute;
+    bottom: 3cqw;
+    right: 3cqw;      /* 왼쪽 아래로 보내려면 left: 3cqw; */
+    background: var(--brand-bg);
+    color: var(--brand-text);
+    font-size: 3cqw;
+    letter-spacing: 0.3cqw;
+    padding: 0.4cqw 2.4cqw;
+    border-radius: 2.5cqw;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="title">
+      <div class="ko">야구 게임</div>
+      <div class="en">Bulls and Cows</div>
+    </div>
+    <div class="brand">수수랜드</div>
+  </div>
+
+<button id="save">PNG 만들기</button>
+<div id="result"></div>
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.min.js"></script>
+<script>
+async function toDataURL(src) {
+  const res = await fetch(src, { cache: 'no-cache' });
+  const blob = await res.blob();
+  return new Promise(r => {
+    const fr = new FileReader();
+    fr.onload = () => r(fr.result);
+    fr.readAsDataURL(blob);
+  });
+}
+
+async function getFontCSS() {
+  const css = await (await fetch(
+    'https://fonts.googleapis.com/css2?family=Jua&display=swap'
+  )).text();
+  const urls = [...css.matchAll(/url\((https:[^)]+)\)/g)].map(m => m[1]);
+  let out = css;
+  for (const u of urls) {
+    out = out.split(u).join(await toDataURL(u));
+  }
+  return out;
+}
+
+document.getElementById('save').onclick = async () => {
+  const node = document.querySelector('.banner');
+  const oldBg = node.style.background;
+  try {
+    await document.fonts.ready;
+    const bg = await toDataURL('https://soosooland.com/yagoo/yagoo51.png');
+
+    // 배경 그림을 미리 완전히 읽어 두기
+    const img = new Image();
+    img.src = bg;
+    await img.decode();
+
+    node.style.background = 'url("' + bg + '") center / cover';
+    await new Promise(r => setTimeout(r, 300));
+
+    const fontEmbedCSS = await getFontCSS();
+    const opts = {
+      pixelRatio: 1200 / node.offsetWidth,
+      fontEmbedCSS: fontEmbedCSS
+    };
+
+    await htmlToImage.toPng(node, opts); // 연습용 (결과는 버림)
+    const url = await htmlToImage.toPng(node, opts); // 진짜 결과
+
+    document.getElementById('result').innerHTML =
+      '<p>그림을 꾹 눌러서 "사진에 추가"를 선택하세요</p><img src="' + url + '" style="width:100%;max-width:1200px">';
+  } catch (e) {
+    alert('오류: ' + (e && e.message ? e.message : e));
+  } finally {
+    node.style.background = oldBg;
+  }
+};
+</script>
+
+
+</body>
+</html>
