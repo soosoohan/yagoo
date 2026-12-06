@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Word Baseball - English Word Bulls and Cows | Soosooland</title>
+<title>English Word Bulls and Cows | Soosooland</title>
   
 <script>
   if (window.top !== window.self) {
@@ -24,13 +24,13 @@
   gtag('config', 'G-4YZHC1G9FN');
 </script>
    <!-- SEO Meta Tags -->
-    <meta name="description" content="Guess the hidden word with S/B hints. Puzzle for brain training and vocabulary!">
+   <meta name="description" content="Guess the hidden word with Bull/Cow hints. Puzzle for brain training and vocabulary!">
     <meta name="keywords" content="word baseball, word guessing game, bulls and cows, Soosooland, logic puzzle, english learning, brain training">
     <meta name="author" content="Soosooland">
     
     <!-- Open Graph -->
-    <meta property="og:title" content="Word Baseball - English Word Bulls and Cows">
-    <meta property="og:description" content="Guess the hidden English word using strike and ball hints.">
+    <meta property="og:title" content="English Word Bulls and Cows">
+    <meta property="og:description" content="Guess the hidden English word using bull and cow hints.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://soosooland.com/yagoo/EN2-en.html">
     <meta property="og:image" content="https://soosooland.com/images/yagoo.png">
@@ -46,8 +46,8 @@
 {
   "@context": "https://schema.org",
   "@type": "VideoGame",
-  "name": "Word Baseball",
-  "description": "Word guessing game with strike and ball hints. Guess the hidden word with S/B hints. Puzzle for brain training and vocabulary! You can choose 3, 4, 5, or 6 letters, it has a massive word pool, and clicking the hint lets you browse the list of words in the word pool.",
+  "name": "Word Bulls and Cows",
+  "description": "Word guessing game with bull and cow hints. Guess the hidden word with Bull/Cow hints. Puzzle for brain training and vocabulary! You can choose 3, 4, 5, or 6 letters, it has a massive word pool, and clicking the hint lets you browse the list of words in the word pool.",
   "url": "https://soosooland.com/yagoo/EN2-en.html",
   "genre": ["Puzzle", "Logic"],
   "gamePlatform": "Web browser",
@@ -157,16 +157,15 @@ margin-top: auto;
   </svg>
  </button>
  <div class="app">
-  <h1>Word baseball<span style="color:#94a3b8"></span></h1>
+  <h1>Word bulls and Cows<span style="color:#94a3b8"></span></h1>
   <div class="card">
     <strong>Game Rules</strong>
     <ol style="font-size:calc(var(--fs) * 0.9); padding-left:20px;">
       <li>Guess the secret English word.</li>
       <li>You can choose a word length of 3, 4, 5, or 6 letters.</li>
       <li>You can allow or disallow repeated letters.</li>
-      <li>S (Strike): Number of letters in the correct position.</li>
-      <li>B (Ball): Number of letters in the word but in a different position.</li>
-      <li>O (Out): Number of letters not included in the secret word.</li>
+      <li>Bull: Number of letters in the correct position.</li>
+      <li>Cow: Number of letters in the word but in a different position.</li>
       <li>The game ends when you guess the word correctly or use up all attempts.</li>
     </ol>
   </div>
@@ -318,7 +317,7 @@ function countSB(secret, guess){
 function appendLog(word, score){
   const div = document.createElement('div');
   div.className = 'try';
-  div.innerHTML = `<span>${word}</span><span>${score.S}S ${score.B}B ${score.O}OUT</span>`;
+  div.innerHTML = `<span>${word}</span><span>${score.S} Bull ${score.B} Cow</span>`;
   logEl.prepend(div);
 }
 
