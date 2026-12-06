@@ -448,13 +448,13 @@ function reset() {
     return { s, b, outs: guess.length - (s+b) };
   }
 
-  function addRow(guess, s, b, outs) {
-    let result = `${s}S ${b}B`;
-    if (outs > 0) result += ` ${outs}OUT`;
-    const tr = document.createElement("tr");
-    tr.innerHTML = `<td>${tries}</td><td><strong>${guess}</strong></td><td>${result}</td>`;
-    tbody.prepend(tr);
-  }
+ function addRow(guess, s, b, outs) {
+  const result = `${s} Bull ${b} Cow`;
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td>${tries}</td><td><strong>${guess}</strong></td><td>${result}</td>`;
+  tbody.prepend(tr);
+}
+    
 function onTry() {
     if (finished || !mode) return;
     const g = guessEl.value.trim();
