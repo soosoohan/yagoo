@@ -181,7 +181,36 @@ body {
     .key-submit { background:#3b82f6; color:#fff; }
     .legend { display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:16px; color:#94a3b8; }
     .legend .swatch { display:inline-block; width:14px; height:14px; border-radius:4px; margin-right:6px; vertical-align:-2px; }
-  footer {
+
+#newGame {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: none;
+  border: none;
+  font-size: 36px;
+  line-height: 1;
+  flex: 0 0 auto;
+  align-self: center;
+  background: #888;
+  border: none;
+  border-radius: 8px;
+  position: relative;
+  cursor: pointer;
+}
+
+#newGame::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 23px;
+  height: 23px;
+  background: #fff;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transform: translate(-40%, -50%);
+}
+    footer {
 text-align: center;
 color: #c3dbdb;
 font-size: 0.8rem;
