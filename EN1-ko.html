@@ -259,11 +259,35 @@ margin-top: auto;
 
 /* 모바일에서 기존 입력창 숨기기 */
 .hidden { display: none; }
-@media (max-width: 480px) {
-.back-button { top: max(30px, env(safe-area-inset-top) + 10px); left: 10px; width: 40px; height: 40px; font-size: 1.5em; }
-.toolbar h1 {
-  font-size: 38px;
+.length-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  box-sizing: border-box;
 }
+
+.length-btn {
+  flex: 0 1 auto;
+  min-width: 0;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+}
+
+#newGame {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+}
+@media (max-width: 600px) {
+  body { padding: 8px; }
+  .app { padding: 10px; }
+}
+   
+@media (max-width: 480px) {
+.back-button { width: 40px; height: 40px; font-size: 1.5em; }
 }
 
   </style>
