@@ -136,16 +136,29 @@ body {
     label {font-size:20px;}
 
     /* === Length Buttons === */
-    .length-buttons { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-    .length-btn {
-      padding: 8px 14px;
-      border-radius: 8px;
-      background: #374151;
-      color: #e5e7eb;
-      border: 2px solid transparent;
-      font-size: 20px;
-      cursor: pointer;
-    }
+   .length-buttons {
+  display: flex;
+  gap: 6px;
+  margin: 10px 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.length-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 56px;
+  height: 48px;
+  padding: 0;
+  border-radius: 6px;
+  border: 2px solid #374151;
+  background: #1f2937;
+  color: #e5e7eb;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.2s;
+}
     .length-btn.active {
       background: #3b82f6;
       color: #fff;
