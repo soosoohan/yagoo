@@ -488,16 +488,16 @@ document.getElementById('kbSubmit').addEventListener('click', onSubmit);
 newGameBtn.addEventListener('click', startGame);
 revealBtn.addEventListener('click', ()=>{
   if(secret){
-    setStatus(`The answer was ${secret}`,'ok');
+    setStatus(`정답은 ${secret}였어요`,'ok');
     gameOver = true;
     toggleInput(false);
   }
 });
 guessInput.addEventListener('keydown', e=>{ if(e.key==='Enter') onSubmit(); });
-allowRepeats.addEventListener('change', ()=>setStatus('Choose word length and repeat option, then press [New Game]','warn'));
-
+allowRepeats.addEventListener('change', ()=>setStatus('글자 수와 중복 허용 옵션을 선택한 뒤 ▶를 누르세요','warn'));
+    
 toggleInput(false);
-setStatus('단어 길이를 고른 후 [새 게임]을 누르세요.','warn');
+setStatus('단어 길이를 고른 후 ▶을 누르세요.','warn');
 </script>
 
 </body>
