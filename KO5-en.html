@@ -75,6 +75,19 @@
   flex-direction: column;
   min-height: 100vh;
 }
+.toolbar {
+  position: relative;
+  margin: 0 auto;   
+  padding: 6px 15px;    
+  background: transparent;
+  border: none;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  }
 .back-button { position: fixed; top: max(48px, env(safe-area-inset-top) + 20px); left: 22px; width: 44px; height: 44px; padding: 0; font-size: 1.8em; font-weight: bold; 
    background: #E6B800;
    color: #0f172a;
@@ -83,7 +96,7 @@
     background-color: #B2924F;
     color: #0f172a;
 }
-  .wrap { margin:auto; width:min(820px, 100%); padding:24px; }
+  .wrap { margin:auto; width:min(800px, 100%); padding:24px; }
   .card { background:var(--card); border:1px solid rgba(255,255,255,.08); border-radius:20px; padding:22px; box-shadow: 0 10px 30px rgba(0,0,0,.35);}
   h1 { margin:0 0 8px; font-size: 25px; text-align: center;}
   .sub { color:var(--muted); margin-bottom:18px; font-size: 20px; }
