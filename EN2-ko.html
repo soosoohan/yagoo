@@ -67,26 +67,57 @@
       padding: 0;
       box-sizing: border-box;
     }
-    html, body {
-      touch-action: manipulation;
-      user-select: none;
-    }
-    body {
+  html, body {
+  width: 100%;
+  overflow-x: hidden;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+body {
   font-family: Arial, sans-serif;
   background: #0f172a;
   color: #e5e7eb;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   padding: 20px;
   font-size: 20px;
 }
-    .back-button { position: fixed; top: max(48px, env(safe-area-inset-top) + 20px); left: 22px; width: 44px; height: 44px; padding: 0; font-size: 1.8em; font-weight: bold; 
-    background-color: #e5e7eb;
-    color: #0f172a;
-    border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;z-index: 100;}
 
-    .app { max-width: 600px; width: 100%; background: #111827; padding: 20px; border-radius: 10px; }
+ .toolbar {
+  position: relative;
+  margin: 0 auto;   
+  padding: 6px 15px;    
+  background: transparent;
+  border: none;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  }
+
+  .back-button { 
+  display: flex;
+  margin-left: 15px;
+  width: 44px; height: 44px; padding: 0; font-size: 1.8em; 
+  font-weight: bold; 
+  background: #E6B800;
+  color: #0f172a;
+  border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;z-index: 100;}
+   
+   .back-button:hover {
+    background-color: #B2924F;
+    color: #0f172a;
+}
+
+.app {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+}
     h1 { margin-top: 0; font-size:30px;}
     select, input, button { padding: 8px; margin: 4px; border-radius: 5px; border: none;  font-size:20px;}
     button { cursor: pointer; font-size:20px;}
