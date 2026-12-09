@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Soosoo Word Baseball - English Word Bulls and Cows | Soosooland</title>
+  <title>Easy Word Baseball - English Word Bulls and Cows | Soosooland</title>
   <script>
     if (window.top !== window.self) {
       window.top.location = "https://soosooland.com";
@@ -30,7 +30,7 @@
     <meta name="author" content="Soosooland">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Soosoo Word Baseball - English Word Bulls and Cows">
+    <meta property="og:title" content="Easy Word Baseball - English Word Bulls and Cows">
     <meta property="og:description" content="Easy English word Bulls and Cows! Per-position S/B/O hints for beginners">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://soosooland.com/yagoo/EN1-en.html">
@@ -48,7 +48,7 @@
 {
   "@context": "https://schema.org",
   "@type": "VideoGame",
-  "name": "Soosoo Word Baseball",
+  "name": "Easy Word Baseball",
   "description": "Word guessing game with strike and ball hints. Easy English word Bulls and Cows! Per-position S/B/O hints for beginners. Word Bulls and Cows! S/B/O hints. Beginner-friendly puzzle for English learners.",
   "url": "https://soosooland.com/yagoo/EN1-en.html",
   "genre": ["Puzzle", "Logic"],
@@ -206,6 +206,31 @@ color: #c3dbdb;
 font-size: 0.8rem;
 margin-top: auto;
 }
+#newGame {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  padding: 0;
+  flex: 0 0 auto;
+  align-self: center;
+  background: #888;
+  border: none;
+  border-radius: 8px;
+  position: relative;
+  cursor: pointer;
+}
+
+#newGame::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 23px;
+  height: 23px;
+  background: #fff;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transform: translate(-40%, -50%);
+}
 
 /* 모바일에서 기존 입력창 숨기기 */
 .hidden { display: none; }
@@ -248,7 +273,7 @@ margin-top: auto;
     <button class="length-btn active" data-length="4">4</button>
     <button class="length-btn" data-length="5">5</button>
     <button class="length-btn" data-length="6">6</button>
-    <button id="newGame">▶</button>
+    <button id="newGame" aria-label="New Game"></button>
 </div>
   </div>
 
@@ -574,7 +599,7 @@ setStatus('Word length selected. Press ▶.','warn');
 
     // 초기
     toggleInput(false);
-    setStatus('Word length selected. Press [▶].','warn');
+    setStatus('Word length selected. Press ▶.','warn');
     renderAlphabetKeyboard();
   </script>
 
