@@ -87,6 +87,15 @@
   align-items: center;
   box-sizing: border-box;
   }
+.toolbar h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: 38px;
+  white-space: nowrap;
+}
+
 .back-button { 
   display: flex;
   margin-left: 15px;
@@ -99,7 +108,7 @@
     background-color: #B2924F;
     color: #0f172a;
 }
-  .wrap { margin:auto; width:min(800px, 100%); padding:0 24px 24px; }
+  .wrap { margin:0 auto; width:min(800px, 100%); padding:10px 24px 24px; }
   .card { background:var(--card); border:1px solid rgba(255,255,255,.08); border-radius:20px; padding: 0 22px; box-shadow: 0 10px 30px rgba(0,0,0,.35);}
   h1 { margin:0 0 8px; font-size: 25px; text-align: center;}
   .sub { color:var(--muted); margin-bottom:18px; font-size: 20px; }
@@ -237,10 +246,10 @@ margin-top: auto;
     <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
  </button>
-</div>
+ <h1>쉬운 한글야구</h1>
+   </div>
  <div class="wrap">
   <div class="card">
-    <h1>쉬운 한글야구</h1>
     <div class="sub">
   <p>쉬운 한글 야구 게임은 컴퓨터가 정한 비밀 한글 단어를 맞히는 논리 추리 게임입니다.</p>
 
