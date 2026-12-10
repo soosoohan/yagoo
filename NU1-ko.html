@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <title>수수 숫자야구 - 숫자 맞추기 게임 | 수수랜드</title>
+    <title>쉬운 숫자야구 - 숫자 맞추기 게임 | 수수랜드</title>
 
 <script>
   if (window.top !== window.self) {
@@ -28,7 +28,7 @@
     
     <!-- SEO Meta Tags -->
     <meta name="description" content="쉬운 숫자야구! 자리마다 S/B/O 힌트를 주는 친절한 버전. 초등학생도 즐길 수 있는 숫자 추리 게임.">
-    <meta name="keywords" content="수수숫자야구, 숫자야구, 숫자맞추기게임, 쉬운숫자게임, 초등수학, 논리게임, 추리게임, 두뇌게임, 치매예방">
+    <meta name="keywords" content="숫자야구, 숫자맞추기게임, 쉬운숫자게임, 초등수학, 논리게임, 추리게임, 두뇌게임, 치매예방">
     <meta name="author" content="Soosooland">
     
     <!-- Open Graph -->
@@ -50,7 +50,7 @@
 {
   "@context": "https://schema.org",
   "@type": "VideoGame",
-  "name": "수수 숫자 야구",
+  "name": "쉬운 숫자 야구",
   "description": "자리마다 S/B/O 힌트를 주는 쉬운 숫자 추리 게임.",
   "url": "https://soosooland.com/yagoo/NU1-ko.html",
   "genre": ["Puzzle", "Logic"],
@@ -76,11 +76,13 @@
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-}
+  width: 100%;
+  max-width: 800px;
+  }
 .toolbar {
   position: relative;
   margin: 0 auto;   
-  padding: 0 15px;    
+  padding: 6px 15px;    
   background: transparent;
   border: none;
   width: 100%;
@@ -90,6 +92,14 @@
   align-items: center;
   box-sizing: border-box;
   }
+.toolbar h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: 38px;
+  white-space: nowrap;
+}
 .back-button { 
   display: flex;
   margin-left: 15px;
@@ -102,7 +112,7 @@ border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: 
     background-color: #B2924F;
     color: #0f172a;
 } 
-  .wrap { margin:0 auto; width:min(720px, 100%); padding:24px; }
+  .wrap { margin:0 auto; width:min(800px, 100%); padding:24px; }
   .card { background:var(--card); border:1px solid rgba(255,255,255,.08); border-radius:20px; padding:22px; box-shadow: 0 10px 30px rgba(0,0,0,.35);}
   h1 { margin:0 0 8px; font-size: 30px;}
   .sub { color:var(--muted); margin-bottom:18px; font-size: 20px; }
@@ -313,10 +323,10 @@ margin-bottom: 8px;
     <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
  </button>
-</div>
+<h1>쉬운 숫자야구</h1>
+    </div>
 <div class="wrap">
   <div class="card">
-    <h1>수수 숫자야구</h1>
     <div style="margin:10px 0;padding:10px 14px;border:1px solid #ccc;border-radius:8px;background:#143148;color:#d7e7f5;font-size:20px;line-height:1.6">
   <strong>게임 규칙:</strong> <br>
   - 숫자 추리 퍼즐 게임입니다.<br>
