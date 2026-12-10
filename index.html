@@ -229,9 +229,9 @@ header { display: flow-root; height: auto !important; }
         <ul>
           <li>비밀 코드를 맞추는 퍼즐입니다.</li>
           <li><b>S</b>: 글자 또는 숫자가 맞는 자리에 있음 · <b>B</b>: 글자 또는 숫자가  있는데 자리가 다름 · <b>O</b>: 없음</li>
-          <li>수수영어야구, 수수숫자야구, 수수한글야구는 자리마다 S/B/O를 알려줍니다.</li>
-          <li>수수한글야구는 워드풀에 없는 단어도 입력 가능합니다.</li>
-          <li>수수한글야구(쉬움)과 한글야구(쉬움)의 정답은 받침이 없는 단어만 있습니다.</li>
+          <li>쉬운 영어야구, 쉬운 숫자야구, 쉬운 한글야구는 자리마다 S/B/O를 알려줍니다.</li>
+          <li>쉬운 한글야구는 워드풀에 없는 단어도 입력 가능합니다.</li>
+          <li>쉬운 한글야구(받침 없음)과 한글야구(받침 없음)의 정답은 받침이 없는 단어만 있습니다.</li>
           <li>영어 버전 게임 중 일부는 전통적인 불스앤 카우 규칙을 따르고 있습니다.</li>
         </ul>
 
@@ -255,7 +255,7 @@ header { display: flow-root; height: auto !important; }
           <div class="group">
             <h4> 숫자 야구 </h4>
             <div class="buttons">
-            <button class="main-game-button" onclick="location.href='NU1-ko.html'">수수 숫자야구</button>
+            <button class="main-game-button" onclick="location.href='NU1-ko.html'">쉬운 숫자야구</button>
             <button class="main-game-button" onclick="location.href='NU2-ko.html'">숫자야구</button>
             <button class="main-game-button" onclick="location.href='NU3-ko.html'">AI 대결 숫자야구</button>
             <button class="main-game-button" onclick="location.href='NU4-ko.html'">2인 대결 숫자야구</button>
@@ -266,9 +266,9 @@ header { display: flow-root; height: auto !important; }
             <h4> 한글 야구 </h4>
             <div class="buttons">
               <!-- 파일명에 맞게 href 수정 -->
-              <button class="main-game-button" onclick="location.href='KO5-ko.html'">수수 한글야구(쉬움)</button>
-              <button class="main-game-button" onclick="location.href='KO3-ko.html'">수수 한글야구</button>
-              <button class="main-game-button" onclick="location.href='KO6-ko.html'">한글야구(쉬움)</button>
+              <button class="main-game-button" onclick="location.href='KO5-ko.html'">쉬운 한글야구(받침 없음)</button>
+              <button class="main-game-button" onclick="location.href='KO3-ko.html'">쉬운 한글야구</button>
+              <button class="main-game-button" onclick="location.href='KO6-ko.html'">한글야구(받침 없음)</button>
               <button class="main-game-button" onclick="location.href='KO7-ko.html'">한글야구</button>
             </div>
         </div> 
@@ -284,10 +284,10 @@ header { display: flow-root; height: auto !important; }
           
           <li>Guess the secret code puzzle. (Known as <b>Bulls and Cows</b> in English-speaking countries.)</li>
           <li><b>S</b> (Strike, "Bull"): correct value & position · <b>B</b> (Ball, "Cow"): correct value, wrong position · <b>O</b> (Out): not present</li>
-          <li>Soosoo Hangul Baseball : Any word can be entered, even if not in the word pool.</li>
+          <li>Easy Hangul Baseball : Any word can be entered, even if not in the word pool.</li>
           <li>Hangul Baseball :Only words in the word pool can be entered.</li>  
-          <li>Soosoo Hangul Baseball (Easy): words without batchim. Any word can be entered, even if not in the word pool.</li>
-          <li>Hangul Baseball (Easy): words without batchim. Only words in the word pool can be entered.</li>
+         <li>Easy Hangul Baseball (No final): Words without a final consonant (batchim). Any word is accepted, even if it's not in the word list.</li>
+          <li>Hangul Baseball (No final): Words without a final consonant (batchim). Only words in the word list are accepted.</li>
           <li>Some of the English game versions follow the traditional rules of Bulls and Cows.</li>    
         </ul>
 
@@ -309,7 +309,7 @@ header { display: flow-root; height: auto !important; }
           <div class="group">
             <h4>Number Baseball </h4>
             <div class="buttons">
-              <button class="main-game-button" onclick="location.href='NU1-en.html'">Soosoo Number Baseball</button>
+              <button class="main-game-button" onclick="location.href='NU1-en.html'">Easy Number Baseball</button>
               <button class="main-game-button" onclick="location.href='NU2-en.html'">Number Baseball</button>
               <button class="main-game-button" onclick="location.href='NU3-en.html'">Number Baseball vs AI</button>
               <button class="main-game-button" onclick="location.href='NU4-en.html'">Number Baseball 2-player</button>
@@ -319,9 +319,9 @@ header { display: flow-root; height: auto !important; }
           <div class="group">
             <h4> Korean Baseball </h4>
             <div class="buttons">
-              <button class="main-game-button" onclick="location.href='KO5-en.html'">Soosoo Hangul Baseball (Easy)</button>
-              <button class="main-game-button" onclick="location.href='KO3-en.html'">Soosoo Hangul Baseball</button>
-              <button class="main-game-button" onclick="location.href='KO6-en.html'">Hangul Baseball (Easy)</button>
+              <button class="main-game-button" onclick="location.href='KO5-en.html'">Easy Hangul Baseball (No final)</button>
+              <button class="main-game-button" onclick="location.href='KO3-en.html'">Easy Hangul Baseball</button>
+              <button class="main-game-button" onclick="location.href='KO6-en.html'">Hangul Baseball (No final)</button>
               <button class="main-game-button" onclick="location.href='KO7-en.html'">Hangul Baseball</button>
             </div>
           </div>
